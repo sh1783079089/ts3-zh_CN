@@ -4,29 +4,17 @@
 
 TeamSpeak 3 客户端的简体中文翻译包。
 
-## 快速安装
+## 手动安装
 
-### 方式一：手动复制
+将 `qm/` 下所有 `_zh.qm` 文件复制到 TeamSpeak 3 安装目录下的 `translations/` 文件夹。
 
-```bash
-git clone https://github.com/tick47/ts3-zh_CN.git
-cd ts3-zh_CN
-sudo cp qm/*_zh.qm /opt/teamspeak3/translations/
-```
+安装后重启 TeamSpeak 3，在设置中选择中文语言即可。
 
-### 方式二：使用 Makefile
-
-```bash
-git clone https://github.com/tick47/ts3-zh_CN.git
-cd ts3-zh_CN
-make install
-```
-
-安装后重启 TeamSpeak 3 客户端，在设置中选择中文语言即可。
+选择路径：Tools→Options→Application→Language→Chinese
 
 ## 从源码构建
 
-需要安装 Qt5 工具链：
+需要安装 Qt5 工具链（Linux为例）：
 
 ```bash
 # Arch Linux
@@ -39,7 +27,7 @@ sudo dnf install qt5-linguist
 
 ```bash
 make build    # 编译 .ts → .qm
-make install  # 安装到 /opt/teamspeak3/translations/
+make install  # 安装到 /opt/teamspeak3/translations/，如路径不一致请手动复制
 make clean    # 清理 .qm 编译产物
 ```
 
