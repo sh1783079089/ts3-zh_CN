@@ -1,0 +1,15 @@
+# Editor
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.bak
+*.tmp
+
+/upstream/
+/.idea/
